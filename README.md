@@ -8,5 +8,4 @@ run AI on an FPGA, let AI build an FPGA design, or both.
 > **Status: draft.** Rules, dates and prizes are being prepared and may change.
 > Watch this repository for the official launch.
 
-The contest documents and the starter kit are under the [MIT License](LICENSE).
-Each entry chooses its own open-source licence.
+See docs in WIKI https://github.com/micro-FPGA/FPGA_AI_Contest/wiki
