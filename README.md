@@ -1,4 +1,4 @@
-# FPGA AI Contest 2028
+# FPGA AI Contest 2027 
 
 ![FPGA AI Contest 2028](docs/FAContest.jpg)
 
