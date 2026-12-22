@@ -1,6 +1,6 @@
 # FPGA AI Contest 2027 
 
-![FPGA AI Contest 2028](docs/FAContest.jpg)
+![FPGA AI Contest 2027](docs/FAContest.jpg)
 
 **Build, innovate, share.** An open online contest where FPGAs and AI meet:
 run AI on an FPGA, let AI build an FPGA design, or both.
