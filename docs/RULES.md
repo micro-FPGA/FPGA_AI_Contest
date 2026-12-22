@@ -77,7 +77,7 @@ Weights are drafts and may change before launch.
 
 ## 6. Submission
 
-By **31 October 2027, 23:59 CET**, each team submits:
+By **31 November 2027, 23:59 CET**, each team submits:
 
 1. A link to a public repository with:
    - all sources needed to rebuild the design
