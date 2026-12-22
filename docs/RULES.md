@@ -1,4 +1,4 @@
-# FPGA AI Contest 2028: rules (draft)
+# FPGA AI Contest 2027: rules (draft)
 
 > **Draft.** Not yet valid. Legal terms (eligibility by country, consent of
 > minors, privacy, prizes and taxes) still have to be checked before launch.
